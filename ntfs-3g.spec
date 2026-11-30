@@ -25,6 +25,9 @@ Source0:	https://tuxera.com/opensource/ntfs-3g_ntfsprogs-%{version}.tgz
 # aarch64 configure does not set HAVE_DLFCN_H, so plugin loading
 # calls dlopen without a declaration and -Werror fails the build.
 Patch0:		ntfs-3g-dlfcn.patch
+# 2026.11.23 changed FILEREADER to ssize_t. The xattr readers were left
+# returning int, which gcc rejects as an incompatible function pointer.
+Patch1:		ntfs-3g-filereader.patch
 Url:		https://github.com/tuxera/ntfs-3g
 BuildRequires:	autoconf
 BuildRequires:	automake
