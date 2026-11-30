@@ -11,13 +11,13 @@
 %define build_external_fuse 0
 %endif
 
-%define major 91
+%define major 92
 %define libname %mklibname %{name}
 %define devname %mklibname -d %{name}
 
 Summary:	Read-write ntfs driver
 Name:		ntfs-3g
-Version:	2026.9.28
+Version:	2026.11.23
 Release:	1
 License:	GPLv2+
 Group:		System/Base
